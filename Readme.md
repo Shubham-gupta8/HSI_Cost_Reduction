@@ -1,0 +1,1 @@
+A deep learning–based framework for hyperspectral band reduction using 1D-CNNs and Integrated Gradients, enabling low-cost multispectral sensor design for tomato leaf disease detection using VIS–NIR hyperspectral imagery.
